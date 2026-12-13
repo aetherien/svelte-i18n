@@ -43,7 +43,7 @@
     "release": " git add package.json && git commit -m \"chore(release): v$npm_package_version :tada:\"",
     "test": "npm run lint && cross-env NODE_ICU_DATA=node_modules/full-icu jest",
     "test:ci": "pnpm test",
-    "update": "pnpx npm-check-updates -u && pnpm install --lockfile-only && pnpm install --frozen-lockfile && pnpm update",
+    "update": "pnpm update --latest",
     "version": "conventional-changelog -p angular -i CHANGELOG.md -s -r 1 && git add CHANGELOG.md",
     "version:patch": "npm version patch --no-git-tag-version"
   },
@@ -90,7 +90,6 @@
     "jest-environment-jsdom": "30.5.2",
     "jest-sonar-reporter": "^2.0.0",
     "knip": "6.55.0",
-    "npm-check-updates": "23.1.1",
     "prettier": "3.10.2",
     "publint": "0.3.25",
     "rollup": "4.70.2",
