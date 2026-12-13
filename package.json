@@ -43,7 +43,7 @@
     "release": " git add package.json && git commit -m \"chore(release): v$npm_package_version :tada:\"",
     "test": "npm run lint && cross-env NODE_ICU_DATA=node_modules/full-icu jest",
     "test:ci": "pnpm test",
-    "update": "npx npm-check-updates -u && npm install && npm update",
+    "update": "npx npm-check-updates -u && npm install && npm update && pnpm install",
     "version": "conventional-changelog -p angular -i CHANGELOG.md -s -r 1 && git add CHANGELOG.md",
     "version:patch": "npm version patch --no-git-tag-version"
   },
@@ -98,7 +98,7 @@
     "rollup-plugin-dts": "6.5.1",
     "rollup-plugin-esbuild": "^6.2.1",
     "sort-package-json": "4.1.0",
-    "svelte": "5.60.2",
+    "svelte": "5.61.0",
     "ts-jest": "29.4.15",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "8.75.0"
