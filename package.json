@@ -1,6 +1,6 @@
 {
   "name": "@aetherien/svelte-i18n",
-  "version": "4.0.75",
+  "version": "4.0.76",
   "description": "Internationalization library for Svelte",
   "keywords": [
     "svelte",
@@ -92,7 +92,7 @@
     "knip": "6.55.0",
     "prettier": "3.10.2",
     "publint": "0.3.25",
-    "rollup": "4.70.2",
+    "rollup": "4.71.0",
     "rollup-plugin-auto-external": "^2.0.0",
     "rollup-plugin-dts": "6.5.1",
     "rollup-plugin-esbuild": "^6.2.1",
