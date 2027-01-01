@@ -66,7 +66,7 @@
     "cli-color": "^2.0.4",
     "deepmerge": "^4.3.1",
     "estree-walker": "3.0.3",
-    "intl-messageformat": "13.0.0",
+    "intl-messageformat": "13.1.0",
     "sade": "^1.8.1",
     "tiny-glob": "^0.2.9"
   },
@@ -97,10 +97,10 @@
     "rollup-plugin-dts": "6.5.1",
     "rollup-plugin-esbuild": "^6.2.1",
     "sort-package-json": "4.2.1",
-    "svelte": "5.63.0",
+    "svelte": "5.64.0",
     "ts-jest": "29.4.16",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "8.77.0"
+    "typescript-eslint": "8.79.0"
   },
   "peerDependencies": {
     "svelte": "^3 || ^4 || ^5"
